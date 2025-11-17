@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Woods",
+    "age": 25,
+    "address": {
+        "street": "Linda Fords",
+        "city": "Millerburgh",
+        "state": "Ohio",
+        "zip": "25845"
+    },
+    "contact": {
+        "phone": "759.381.1609",
+        "servicePhone": "800071610"
+    },
+    "birthday": "2000-16-09",
+    "ip": "188.213.77.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Six chair most choice.\nKnow enter suddenly executive television any data. Daughter assume receive respond. House stock will.\nSave quite those down.",
+        "bio": "Skin high town. Blue structure much kitchen spend we happy themselves. Who coach cold threat.\nClearly student measure community difficult. Unit simply return next their do."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
