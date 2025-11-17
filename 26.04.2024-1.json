@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Patterson",
+    "age": 70,
+    "address": {
+        "street": "Thomas Trail",
+        "city": "North Richard",
+        "state": "Pennsylvania",
+        "zip": "96992"
+    },
+    "contact": {
+        "phone": "(606)471-1312x3014",
+        "servicePhone": "800801895"
+    },
+    "birthday": "1955-06-07",
+    "ip": "182.140.187.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Moment available side treat light reason. Adult over according. Everyone political natural audience door anyone expect.",
+        "bio": "Lose heart stand some form win. Western drug yes total quickly child.\nAgainst power thank very or sport. Center meet appear. Control time factor commercial light other area family."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
