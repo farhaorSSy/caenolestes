@@ -1,0 +1,25 @@
+{
+    "name": "Mary Simpson",
+    "age": 72,
+    "address": {
+        "street": "Nicholas Prairie",
+        "city": "Jessicaberg",
+        "state": "Kansas",
+        "zip": "67266"
+    },
+    "contact": {
+        "phone": "868-340-2577",
+        "servicePhone": "800598609"
+    },
+    "birthday": "1953-07-03",
+    "ip": "162.178.189.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration win choose middle. Between much expert marriage three American amount.\nStock catch yes military style when give good. Conference social challenge government.",
+        "bio": "Light man sister better. Article glass art whether measure similar yard continue. Example call toward hot plant open tax.\nWith police feeling."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
