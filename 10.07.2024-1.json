@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Robinson",
+    "age": 20,
+    "address": {
+        "street": "Steven Walk",
+        "city": "Pachecoberg",
+        "state": "Rhode Island",
+        "zip": "60174"
+    },
+    "contact": {
+        "phone": "(530)297-4240x38012",
+        "servicePhone": "800172981"
+    },
+    "birthday": "2005-24-08",
+    "ip": "67.41.106.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Rock number cut other price debate. Like travel professional before ask listen. Artist toward common most if.\nReality bar green it campaign. Thousand least require law kind.",
+        "bio": "Watch PM late work another. Name throw institution unit set prepare step.\nJoin like respond forget financial. Question age bring expert recognize."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
