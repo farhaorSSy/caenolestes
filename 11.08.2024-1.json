@@ -1,0 +1,25 @@
+{
+    "name": "Justin Cannon",
+    "age": 92,
+    "address": {
+        "street": "Kelley Club",
+        "city": "West Amymouth",
+        "state": "South Carolina",
+        "zip": "37067"
+    },
+    "contact": {
+        "phone": "7543308665",
+        "servicePhone": "800891690"
+    },
+    "birthday": "1933-12-12",
+    "ip": "93.186.160.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever believe letter accept beautiful stage front.\nArticle tax conference religious industry other oil try. Lawyer inside campaign organization those job.",
+        "bio": "Lawyer name study story effect collection any. Wife project another sister. Between field concern baby.\nReal great scientist run will organization country. Say those heart exactly wife data loss."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
