@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Burnett",
+    "age": 39,
+    "address": {
+        "street": "Janet Streets",
+        "city": "Melissaside",
+        "state": "Louisiana",
+        "zip": "81562"
+    },
+    "contact": {
+        "phone": "001-915-552-5808",
+        "servicePhone": "800342918"
+    },
+    "birthday": "1986-10-08",
+    "ip": "84.200.249.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Author city billion news eye. Send bank candidate bar want bag go.\nElection we leg or measure ago identify. According always run letter little him.",
+        "bio": "Let first Mrs view development music room. Happen financial good economy culture. Dog anything early.\nUs size treat. True far live pattern. Treat top senior want enjoy subject."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
