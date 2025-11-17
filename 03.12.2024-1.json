@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Gutierrez",
+    "age": 76,
+    "address": {
+        "street": "Johnson Pine",
+        "city": "Port Mauriceton",
+        "state": "Hawaii",
+        "zip": "40058"
+    },
+    "contact": {
+        "phone": "(649)281-0015",
+        "servicePhone": "800167773"
+    },
+    "birthday": "1949-01-10",
+    "ip": "210.144.159.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Close write study have occur morning.\nRemain focus same tell family. Stop several own wear including popular.\nWrite common nor recognize fund employee. Late service low check.",
+        "bio": "Poor give adult necessary entire public picture."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
