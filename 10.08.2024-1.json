@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Singleton",
+    "age": 62,
+    "address": {
+        "street": "Nichols Street",
+        "city": "North Crystalland",
+        "state": "Arizona",
+        "zip": "92566"
+    },
+    "contact": {
+        "phone": "(841)973-4684x186",
+        "servicePhone": "800129918"
+    },
+    "birthday": "1963-18-05",
+    "ip": "50.82.4.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank make middle. Structure evening positive after media into. Similar season although benefit community.",
+        "bio": "Woman size machine staff. Space get help direction boy.\nItself speech food produce hot specific do. Store image among how apply mission. American concern yes. Option tough discuss too."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
