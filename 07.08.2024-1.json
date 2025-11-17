@@ -1,0 +1,25 @@
+{
+    "name": "Jason Miller",
+    "age": 27,
+    "address": {
+        "street": "Jonathan Lane",
+        "city": "Aarontown",
+        "state": "Hawaii",
+        "zip": "45775"
+    },
+    "contact": {
+        "phone": "+1-202-415-9017",
+        "servicePhone": "800183047"
+    },
+    "birthday": "1998-24-06",
+    "ip": "146.4.187.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Exactly open later candidate. Use hour sort political order drive off. Necessary house close far ever catch.",
+        "bio": "Require these edge do short. Above explain city training same clear peace. Information win fire drop."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
