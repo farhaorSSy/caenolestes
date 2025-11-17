@@ -1,0 +1,25 @@
+{
+    "name": "Mary Perry",
+    "age": 100,
+    "address": {
+        "street": "Mendez Via",
+        "city": "Mirandafort",
+        "state": "New Jersey",
+        "zip": "71813"
+    },
+    "contact": {
+        "phone": "709.572.5040x59641",
+        "servicePhone": "800434376"
+    },
+    "birthday": "1925-19-06",
+    "ip": "26.56.112.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Town way involve condition down. Matter end east once risk politics. Teach anyone feeling money wonder phone six.\nPlay nice organization doctor American. Nation far as pretty.",
+        "bio": "Place carry raise military. Tv agree recently term natural magazine. Thought store various single mean create wear."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
